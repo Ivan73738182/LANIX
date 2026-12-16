@@ -23,7 +23,7 @@
 
 ## Сборка
 
-Только через GitHub Actions: вкладка **Actions → Build APK → Run workflow**. Готовый APK лежит в Artifacts запуска (`lanix-debug-apk`).
+Только через GitHub Actions. Сборка запускается автоматически при каждом пуше в `main`. Вручную: вкладка **Actions → Build APK → Run workflow**. Готовый APK лежит в Artifacts запуска (`lanix-debug-apk`).
 
 В репозитории нет папки-обёртки Gradle и `MainActivity`: их создаёт `flutter create` внутри CI. Существующие файлы (`lib/`, `pubspec.yaml`, `AndroidManifest.xml`) он не трогает.
 

@@ -1,8 +1,10 @@
 name: Build APK
 
-# Пока только ручной запуск: Actions → Build APK → Run workflow.
-# Первую сборку запускаем после подтверждения application ID (com.ivangames.lanix).
+# Сборка запускается автоматически при каждом пуше в main.
+# Вручную тоже можно: Actions → Build APK → Run workflow.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 jobs:
