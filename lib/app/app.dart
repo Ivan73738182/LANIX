@@ -33,7 +33,7 @@ class LanixApp extends ConsumerWidget {
     return ThemeData(
       useMaterial3: true,
       brightness: Brightness.dark,
-      colorScheme: const ColorScheme.dark(
+      colorScheme: ColorScheme.dark(
         primary: LanixColors.accent,
         secondary: LanixColors.accentBlue,
         surface: LanixColors.card,

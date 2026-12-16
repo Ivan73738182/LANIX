@@ -22,6 +22,7 @@ class LanClient {
   }) async {
     final socket = await WebSocket.connect('ws://$host:$port/ws')
         .timeout(const Duration(seconds: 6));
+    socket.pingInterval = const Duration(seconds: 5); // обрыв видим примерно за 10 с
     _socket = socket;
     socket.listen(
       (raw) {

@@ -51,6 +51,7 @@ class LanServer {
   }
 
   void _accept(WebSocket socket) {
+    socket.pingInterval = const Duration(seconds: 5);
     _members[socket] = const _Member(id: '', name: '');
     socket.listen(
       (raw) => _onFrame(socket, raw),
