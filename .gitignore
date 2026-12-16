@@ -1,0 +1,22 @@
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Android: локальные файлы и подписи. Ключи подписи только в секретах GitHub Actions.
+local.properties
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+key.properties
+*.jks
+*.keystore
+
+# Сборки не храним в репозитории
+*.apk
+*.aab
